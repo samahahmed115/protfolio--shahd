@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="Web Developer, Full-Stack Developer, JavaScript, TypeScript, Portfolio"
+    />
+    <title>shahd - Full-Stack Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+
+  <body class="dark">
+    <div id="scroll-progress"></div>
+    <nav id="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">SH</a>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+            <i data-lucide="sun" id="theme-icon"></i>
+          </button>
+          <button
+            id="mobile-menu-toggle"
+            class="icon-btn mobile-only"
+            aria-label="Toggle menu"
+          >
+            <i data-lucide="menu" id="menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <canvas id="particles-canvas"></canvas>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-title">Shahd Ahmed</h1>
+          <h2 class="hero-subtitle">Full-Stack Web Developer</h2>
+          <p class="hero-description">
+            “A dedicated Full Stack Developer 🚀 with a strong focus on crafting
+            powerful and engaging web applications using Laravel, Vue.js, and
+            modern JavaScript technologies. I transform concepts into clean,
+            scalable, and high-performance digital solutions, blending technical
+            precision with a passion for creating seamless user experiences.
+            Always learning, always building — turning ideas into reality, one
+            line of code at a time.”
+          </p>
+
+          <div class="hero-social">
+            <a
+              href="https://github.com/Fathy288"
+              target="_blank"
+              class="social-icon"
+              aria-label="GitHub"
+            >
+              <i data-lucide="github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              class="social-icon"
+              aria-label="LinkedIn"
+            >
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="shahd90@gmail.com" class="social-icon" aria-label="Email">
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              Hire Me
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#" class="btn btn-secondary">
+              <i data-lucide="download"></i>
+              Resume
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <a href="#about" aria-label="Scroll down">
+          <i data-lucide="chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            About <span class="text-gradient">Me</span>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-image">
+            <div class="image-glow"></div>
+            <img
+              src="assets/WhatsApp Image 2025-11-26 at 00.28.43.jpeg"
+              alt="Profile"
+              class="profile-img"
+            />
+          </div>
+
+          <div class="about-text">
+            <p class="about-description">
+              I’m a passionate full-stack developer with deep expertise in
+              modern web technologies. With a solid foundation in React, I
+              create scalable and high-performance applications that address
+              real-world challenges with clarity and efficiency.
+            </p>
+            <p class="about-description">
+              My journey began with acuriosity for building interactive digital
+              experiences, and over time it evolved into a dedication to
+              crafting elegant, user-focused solutions. I specialize in using
+              Vue.js, JavaScript, HTML5, CSS3, REST APIs, and Laravel to bring
+              ideas to life through clean, robust, and seamless web
+              applications.
+            </p>
+
+            <div class="highlights">
+              <div class="highlight-card">
+                <i data-lucide="code-2"></i>
+                <h3>Clean Code</h3>
+                <p>
+                  Writing maintainable, scalable code following best practices
+                </p>
+              </div>
+              <div class="highlight-card">
+                <i data-lucide="palette"></i>
+                <h3>UI/UX Focus</h3>
+                <p>Creating beautiful, intuitive interfaces that users love</p>
+              </div>
+              <div class="highlight-card">
+                <i data-lucide="rocket"></i>
+                <h3>Performance</h3>
+                <p>Optimizing for speed and efficiency in every project</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section 
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Technical <span class="text-gradient">Skills</span>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="code"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Vue.js</span>
+                  <span>98%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="98"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Vuetify</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5/CSS3</span>
+                  <span>98%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="98"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Laravel</span>
+                  <span>99%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="99"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>REST APIs</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PHP</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="90"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="database"></i>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Mysql</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PostgreSQL</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>SQL</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="palette"></i>
+              <h3>Design & Tools</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Tailwind CSS</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Bootstrap</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Git</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="92"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Figma</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Technical <span class="text-gradient">Skills</span>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Frontend -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="code"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Angular</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>TypeScript</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="92"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript (ES6+)</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5/CSS3</span>
+                  <span>98%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="98"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Node.js</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="90"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>REST APIs</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Express.js</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="database"></i>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>MySQL</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="90"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PostgreSQL</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Firebase</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & UI -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i data-lucide="palette"></i>
+              <h3>Tools & UI</h3>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Angular Material</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="95"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Tailwind CSS</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="92"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Git</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="92"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Figma</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Featured <span class="text-gradient">Projects</span>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/inventory-management-dashboard.png" />
+              <div class="project-overlay">
+                <a href="#" class="project-btn">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-btn">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Smart Inventory Management System</h3>
+              <p>
+                A full-featured web application that helps businesses track
+                products, manage stock levels, and automate alerts. Key
+                Features: Real-time inventory tracking with dynamic dashboards
+                CRUD operations for products, categories, and vendors Low-stock
+                automated notifications Role-based authentication (Admin /
+                Staff) Advanced search & filtering
+              </p>
+              <div class="project-tags">
+                <span class="tag">Angular,</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Node.js/Express</span>
+                <span class="tag">Mysql</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/taskflow.jpg" />
+              <div class="project-overlay">
+                <a href="#" class="project-btn">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-btn">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>TaskFlow — Task Management Web App</h3>
+              <p>
+                A full-featured task management platform designed for teams and
+                individuals. The app includes real-time task updates,
+                drag-and-drop boards, user authentication, and role-based
+                access. I built reusable Angular components, optimized state
+                handling using RxJS, and integrated Firebase for secure
+                authentication and real-time data sync.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Angular </span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Firebase</span>
+                <span class="tag">RxJS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="assets/responsive-e-commerce-website-template-bytewebster-1.jpg"
+              />
+              <div class="project-overlay">
+                <a href="#" class="project-btn">
+                  <i data-lucide="external-link"></i>
+                  Live Demo
+                </a>
+                <a href="#" class="project-btn">
+                  <i data-lucide="github"></i>
+                  Code
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>E-Commerce Frontend</h3>
+              <p>
+                A modern e-commerce storefront with smooth user experience and
+                strong state management. I developed dynamic product pages, a
+                fully functional cart & checkout flow, and API integrations for
+                orders, payments, and product catalog. NgRx was used to manage
+                global UI and data state for better performance.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Angular</span>
+                <span class="tag">NgRx</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">REST APIs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Experience & <span class="text-gradient">Education</span>
+          </h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-icon work">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <span class="timeline-date">2024 - Present</span>
+              <h3>Full-Stack Developer</h3>
+              <p>
+                Developed responsive web applications and collaborated with
+                design teams to create exceptional user experiences.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-icon work">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <span class="timeline-date">2023 - 2024</span>
+              <h3>Junior Web Developer</h3>
+              <p>
+                Built and maintained multiple client websites using modern
+                Laravel framework.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-icon work">
+                <i data-lucide="briefcase"></i>
+              </div>
+              <span class="timeline-date">2022</span>
+              <h3>Graduated from faculty of Computer Science</h3>
+              <p>
+                Gained strong theoretical and practical knowledge in data
+                structures, algorithms, databases, and software engineering
+                principles.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Get In <span class="text-gradient">Touch</span>
+          </h2>
+          <div class="section-divider"></div>
+          <p class="section-description">
+            Have a project in mind? Let's work together to create something
+            amazing.
+          </p>
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="contact-cards">
+              <a href="mahmoudfathyy70@gmail.com" class="contact-card">
+                <i data-lucide="mail"></i>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">shahd90@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+201095205748" class="contact-card">
+                <i data-lucide="phone"></i>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">+20 1120467722</span>
+                </div>
+              </a>
+              <div class="contact-card">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Cairo, EG</span>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="margin-top: 2rem">Follow Me</h3>
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" aria-label="GitHub">
+                <i data-lucide="github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com"
+                target="_blank"
+                aria-label="LinkedIn"
+              >
+                <i data-lucide="linkedin"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/share/1H4D9zjSUS/"
+                target="_blank"
+                aria-label="facebook"
+              >
+                <i data-lucide="facebook"></i>
+              </a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <h3>Send Me a Message</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Mahmoud Fathy"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Mahmoud@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2025 All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
